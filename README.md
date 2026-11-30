@@ -1,4 +1,2 @@
-# Dream Roulette v0.1
-Prototipo statico: aprire index.html nel browser oppure caricare i file in un repository GitHub e pubblicare su Vercel senza framework. Il carrello usa localStorage. Nessun backend, pagamento, account o concorso reale. Prodotti, prezzi e premi sono esempi. Prima del lancio: verifica legale indipendente, regolamenti specifici, adempimenti, privacy, condizioni di vendita, catalogo reale, backend e pagamenti.
-
-Versione 0.2: premi concept Hermès Birkin, Rolex Submariner e Venini Fazzoletto; illustrazioni SVG indicative, nessun concorso attivo.
+# Dream Roulette v0.4
+Static frontend for Vercel. Supabase Auth and existing RLS tables. Run migration.sql in SQL Editor before testing. Deploy files at repository root; no build required. In Supabase Authentication > URL Configuration set Site URL and Redirect URLs to exact deployed HTTPS URL (including trailing slash). Test only with authorized test accounts; default Supabase email service may restrict recipients and rate. No real sales, prizes, privacy policy or production readiness. Test registration, confirmation, login, reset, profile, addresses, logout and isolation between two accounts. JS syntax checked only; live backend not tested. Public key only, never service_role. Catalog unchanged.
